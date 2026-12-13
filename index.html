@@ -1,1 +1,607 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ScamVeyra Privacy Policy | BS Innovations</title><style>body{font:17px/1.65 system-ui,sans-serif;max-width:800px;margin:40px auto;padding:0 22px;color:#172534}h1,h2{color:#075c49}small{color:#52616b}</style></head><body><h1>ScamShield Privacy Policy</h1><p>BS Innovations | Verify Before You Trust</p><p>Version 1.0 â€” Draft for verification before publication.</p><h2>Scope</h2><p>This policy describes the intended initial Android release of SCAMVEYRA, a fraud-risk awareness and analysis tool. It does not guarantee that a message, caller, document or transaction is genuine or safe.</p><h2>Information processed</h2><p>When you choose to scan content, ScamShield processes the selected text, images, documents, QR codes or other supported inputs. Supported document analysis is designed to occur on your device after a privacy notice. Online document processing is disabled in this release. OCR extracts information and does not constitute official verification.</p><h2>Optional automatic protection</h2><p>If you enable SMS or WhatsApp protection and grant Android notification access, ScamShield can access notification content, including in the background. Android grants broad notification access; the protection service filters supported messaging applications and analyses accessible message text locally for potential fraud. Hidden content may be unavailable. The reviewed protection service is designed not to upload or retain raw message content or use it for advertising. Limited warning metadata may be retained locally.</p><p>Optional call screening processes eligible incoming call details, including available phone numbers and Android network verification indicators, to assess risk. Missing information may be marked unavailable. Personal block-list functionality is subject to availability and entitlement. Protection is optional; disable it in the app or revoke the relevant access in Android Settings.</p><h2>Local storage and deletion</h2><p>Scan history may retain limited metadata. Manually entered trusted contacts and protection preferences may be stored locally. Caller assessment history is designed to retain up to 500 records, removing records older than 30 days when history is accessed. Personal block-list entries may be stored if that feature is enabled. Privacy controls allow deletion of supported local records and cleanup of eligible temporary files. Original documents and user-exported reports are not intended to be deleted by history cleanup. Exported copies remain under your control.</p><h2>Temporary files</h2><p>Some scanning and report operations require temporary files. Cleanup is designed to remove eligible files after processing or through privacy controls; active operations or failures may delay cleanup.</p><h2>External services</h2><p>The initial configuration disables registered account access, live advertising and subscription purchases. Firebase, Google Mobile Ads and Google Play Billing components are included. Their actual initialization, network traffic and data handling must be verified before this policy is published; this draft does not assert that these SDKs collect no information. External reporting portals and sharing actions are initiated by the user and are subject to the receiving service's policies.</p><h2>Security and choices</h2><p>Do not enter banking passwords, PINs or OTPs. No security system is infallible. You may decline optional permissions, stop protection, manage local records or uninstall the application. ScamShield does not automatically file cybercrime complaints.</p><h2>Contact</h2><p>For privacy questions, support or data-related requests, contact BS Innovations at <a href="mailto:bsinnovations.apps@gmail.com">bsinnovations.apps@gmail.com</a>.</p><h2>Changes</h2><p>We will update this policy when supported features or data practices change.</p></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071B15">
+
+<title>ScamVeyra Privacy Policy | BS Innovations</title>
+
+<style>
+:root {
+    color-scheme: dark;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #071B15;
+    color: #E2E8F0;
+    font-family: system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+.container {
+    max-width: 920px;
+    margin: auto;
+    padding: 32px 22px;
+}
+header {
+    background: #102D23;
+    border: 1px solid #245443;
+    border-radius: 20px;
+    padding: 36px 24px;
+    text-align: center;
+}
+.logo {
+    width: 96px;
+    height: 96px;
+}
+.brand {
+    color: #34D399;
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0 0;
+}
+.tagline {
+    color: #6EE7B7;
+    font-size: 18px;
+    margin: 4px 0;
+}
+.developer {
+    color: #B4CFC5;
+    font-size: 14px;
+}
+h1 {
+    color: #FFFFFF;
+    font-size: 30px;
+    margin-bottom: 4px;
+}
+h2 {
+    color: #34D399;
+    font-size: 22px;
+    margin-top: 0;
+}
+section {
+    background: #0D251D;
+    border: 1px solid #204537;
+    border-radius: 14px;
+    padding: 24px;
+    margin-top: 18px;
+}
+a {
+    color: #6EE7B7;
+    overflow-wrap: anywhere;
+}
+.meta {
+    color: #B4CFC5;
+    font-size: 14px;
+}
+.notice {
+    border-left: 4px solid #34D399;
+    background: #102D23;
+    padding: 16px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+li {
+    margin-bottom: 8px;
+}
+.button {
+    display: inline-block;
+    background: #34D399;
+    color: #071B15;
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    margin: 8px 0;
+}
+footer {
+    text-align: center;
+    padding: 32px 12px;
+    color: #B4CFC5;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+<main class="container">
+
+<header>
+    <svg class="logo" viewBox="0 0 120 120"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+        <rect width="120" height="120"
+              rx="25" fill="#102D23"/>
+        <path
+            d="M60 12 L100 28 V56 C100 86 78 100 60 108 C42 100 20 86 20 56 V28 Z"
+            fill="#0A2119"
+            stroke="#34D399"
+            stroke-width="4"/>
+        <path
+            d="M36 40 L58 79 L86 31"
+            fill="none"
+            stroke="#6EE7B7"
+            stroke-width="10"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </svg>
+
+    <div class="brand">ScamVeyra</div>
+    <p class="tagline">Verify Before You Trust</p>
+    <p class="developer">Developed by BS Innovations</p>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+        Version 1.1 | Revised December 13, 2026
+    </p>
+    <p class="meta">
+        Revised draft for release verification
+    </p>
+</header>
+
+<div class="notice">
+    ScamVeyra, formerly known as ScamShield,
+    is a fraud-risk awareness and digital safety
+    application. This policy explains the intended
+    handling of information and the privacy choices
+    available to users. Feature availability may
+    vary by application version and configuration.
+</div>
+
+<section>
+<h2>1. Scope</h2>
+<p>
+ScamVeyra helps users assess potentially suspicious
+calls, messages, websites, documents, QR codes,
+payment information and other supported content.
+</p>
+<p>
+ScamVeyra provides risk indicators and informational
+guidance. It does not guarantee that any person,
+document, website, payment or transaction is
+genuine, fraudulent or safe.
+</p>
+<p>
+ScamVeyra is not a government authority, bank,
+law enforcement agency or official verification
+service.
+</p>
+</section>
+
+<section>
+<h2>2. Information Processed</h2>
+<p>
+Depending on the features you use, information
+processed may include:
+</p>
+<ul>
+    <li>Registered email address and account information.</li>
+    <li>Text, messages, screenshots and selected images.</li>
+    <li>Documents and supported financial information.</li>
+    <li>Phone numbers and available call screening indicators.</li>
+    <li>Website addresses, QR codes and payment identifiers.</li>
+    <li>Selected audio or media files where supported.</li>
+    <li>Scan results, preferences and protection history.</li>
+    <li>Subscription and purchase entitlement information.</li>
+    <li>Technical diagnostics and service usage information.</li>
+</ul>
+<p>
+Information processing depends on the selected
+feature, permissions, consent and active service
+configuration.
+</p>
+</section>
+
+<section>
+<h2>3. Local Document and Scanner Processing</h2>
+<p>
+Supported scanner operations are designed to use
+on-device processing where available.
+</p>
+<p>
+Optical Character Recognition (OCR) extracts
+information from selected content. OCR results
+do not constitute official document verification.
+</p>
+<p>
+ScamVeyra is designed to preserve original
+user-selected files. Scan operations may create
+temporary working files for processing.
+</p>
+<p>
+Users should avoid submitting unnecessary
+personal or confidential information.
+</p>
+</section>
+
+<section>
+<h2>4. Online Intelligence and AI Services</h2>
+<p>
+Certain supported features may use online
+reputation services, cloud processing or
+artificial intelligence to provide additional
+context and risk assessments.
+</p>
+<p>
+Depending on the enabled feature, relevant
+information may be transmitted to cloud services
+or configured AI providers for analysis.
+</p>
+<p>
+The application is intended to request appropriate
+consent before transmitting user-selected private
+content for optional online AI analysis.
+</p>
+<p>
+Online reputation checks may process identifiers
+such as phone numbers, URLs or payment identifiers
+when the relevant online protection feature
+is enabled.
+</p>
+<p>
+Online processing is subject to the applicable
+service provider's data handling and retention
+practices. AI-generated findings may be incomplete
+or inaccurate and should be independently verified.
+</p>
+</section>
+
+<section>
+<h2>5. Incoming Call Intelligence</h2>
+<p>
+When optional call screening is enabled,
+ScamVeyra may process eligible incoming call
+information, including available phone numbers
+and Android network verification indicators.
+</p>
+<p>
+Depending on permissions, device compatibility
+and service availability, ScamVeyra may display
+a caller intelligence card or risk notification.
+</p>
+<p>
+Online caller reputation checks may transmit
+the relevant phone number to the configured
+reputation service.
+</p>
+<p>
+Unavailable caller identities or verification
+information should not be treated as proof of fraud.
+</p>
+<p>
+Users can disable optional protection features
+or revoke relevant access through Android Settings.
+</p>
+</section>
+
+<section>
+<h2>6. SMS and WhatsApp Protection</h2>
+<p>
+Optional messaging protection may require Android
+notification access.
+</p>
+<p>
+Android grants broad notification access when
+this permission is enabled. The protection service
+is designed to filter supported messaging
+applications and analyse accessible notification
+content for potential fraud indicators.
+</p>
+<p>
+Hidden or unavailable notification content may
+not be accessible.
+</p>
+<p>
+Automatic local message screening is designed
+not to upload or retain raw message content.
+Optional online analysis of user-selected content
+is a separate feature.
+</p>
+<p>
+Limited warning metadata may be retained locally.
+Notification access can be revoked at any time
+through Android Settings.
+</p>
+</section>
+
+<section>
+<h2>7. Banking and Payment Intelligence</h2>
+<p>
+ScamVeyra may analyse user-selected bank
+statements, payment identifiers, UPI information,
+QR codes and other supported financial content.
+</p>
+<p>
+These features provide informational risk
+assessment and do not establish ownership,
+account balances or official banking verification.
+</p>
+<p>
+Never provide banking passwords, card PINs,
+UPI PINs, OTPs or other confidential
+authentication credentials to ScamVeyra.
+</p>
+</section>
+
+<section>
+<h2>8. Accounts and Authentication</h2>
+<p>
+Account-enabled versions of ScamVeyra may use
+Firebase Authentication to manage registration,
+sign-in, email verification and password recovery.
+</p>
+<p>
+Account-related information may be processed
+through Firebase and associated cloud services
+to provide account functionality, security,
+service access and subscription management.
+</p>
+<p>
+Users may request deletion of their registered
+account and associated personal information.
+</p>
+</section>
+
+<section>
+<h2>9. Advertising</h2>
+<p>
+ScamVeyra may display advertisements through
+Google Mobile Ads (AdMob), depending on the
+application configuration and user entitlement.
+</p>
+<p>
+Advertising services may process device
+identifiers, advertising identifiers, IP addresses,
+interaction information and other information
+as described in their applicable privacy policies.
+</p>
+<p>
+Where available, users may manage advertising
+privacy choices through application controls
+and Android settings.
+</p>
+<p>
+<a href="https://policies.google.com/privacy">
+Google Privacy Policy
+</a>
+</p>
+<p>
+<a href="https://policies.google.com/technologies/ads">
+Google Advertising Information
+</a>
+</p>
+</section>
+
+<section>
+<h2>10. Subscriptions and Payments</h2>
+<p>
+Supported premium subscriptions may be purchased
+through Google Play Billing.
+</p>
+<p>
+Purchase tokens, subscription status and related
+entitlement information may be processed to
+validate purchases and provide premium access.
+</p>
+<p>
+Google Play handles payment processing for
+purchases made through Google Play Billing.
+</p>
+<p>
+Users can manage or cancel subscriptions through
+their Google Play account.
+</p>
+<p>
+<a href="https://play.google.com/store/account/subscriptions">
+Manage Google Play Subscriptions
+</a>
+</p>
+</section>
+
+<section>
+<h2>11. Local Storage and Retention</h2>
+<p>
+Depending on enabled features, local storage
+may contain:
+</p>
+<ul>
+    <li>Scan history and limited assessment metadata.</li>
+    <li>Protection preferences and warning history.</li>
+    <li>Manually entered trusted contacts.</li>
+    <li>Personal block-list entries.</li>
+    <li>Temporary scanner and report files.</li>
+</ul>
+<p>
+Caller assessment history is designed to retain
+up to 500 records and remove records older than
+30 days when history is accessed.
+</p>
+<p>
+Privacy controls allow users to delete supported
+local records and clean eligible temporary files.
+</p>
+<p>
+Original documents and user-exported reports
+are not intended to be deleted by history cleanup.
+Exported copies remain under the user's control.
+</p>
+</section>
+
+<section>
+<h2>12. Temporary Files</h2>
+<p>
+Some scanning, document review and report
+generation operations require temporary files.
+</p>
+<p>
+Cleanup mechanisms are designed to remove
+eligible temporary files after processing or
+through application privacy controls.
+</p>
+<p>
+Active operations, application interruptions
+or technical failures may delay cleanup.
+</p>
+</section>
+
+<section>
+<h2>13. Cloud Storage and Service Providers</h2>
+<p>
+ScamVeyra may use third-party services for
+authentication, cloud infrastructure, AI analysis,
+advertising, subscription verification and
+technical service operation.
+</p>
+<ul>
+    <li>Firebase Authentication and Firestore.</li>
+    <li>Google Cloud and Firebase Cloud Functions.</li>
+    <li>Configured AI processing providers.</li>
+    <li>Google Mobile Ads.</li>
+    <li>Google Play Billing.</li>
+</ul>
+<p>
+Cloud information retention depends on the
+specific service, purpose, configured retention
+controls and applicable legal requirements.
+</p>
+<p>
+Third-party services operate under their
+applicable privacy policies and service terms.
+</p>
+<p>
+<a href="https://firebase.google.com/support/privacy">
+Firebase Privacy and Security Information
+</a>
+</p>
+</section>
+
+<section>
+<h2>14. Reports and External Sharing</h2>
+<p>
+Supported features may allow users to generate,
+download or share assessment reports.
+</p>
+<p>
+Reports may contain information from the
+selected content and generated risk findings.
+Users should review reports before sharing them.
+</p>
+<p>
+User-initiated sharing and external reporting
+actions are subject to the receiving service's
+privacy practices.
+</p>
+<p>
+ScamVeyra does not automatically file
+cybercrime complaints on behalf of users.
+</p>
+</section>
+
+<section>
+<h2>15. Permissions and User Choices</h2>
+<p>
+Depending on the selected feature, ScamVeyra
+may request access to supported Android
+permissions or special application access.
+</p>
+<ul>
+    <li>Camera access for supported scanning.</li>
+    <li>Notification access for optional protection.</li>
+    <li>Call screening access for caller intelligence.</li>
+    <li>Notification permissions for safety alerts.</li>
+    <li>Overlay access for supported floating cards.</li>
+    <li>User-selected files or media for analysis.</li>
+</ul>
+<p>
+Users can decline optional permissions and
+manage or revoke access through Android Settings.
+Some features may become unavailable when
+their required permissions are disabled.
+</p>
+</section>
+
+<section>
+<h2>16. Account and Data Deletion</h2>
+<p>
+Users may request deletion of their registered
+ScamVeyra account and associated personal
+information through the available account
+deletion controls or the external deletion page.
+</p>
+<p>
+Certain records may need to be retained for
+legitimate security, fraud prevention, transaction
+recordkeeping or legal requirements.
+</p>
+<p>
+Deleting an account may not automatically
+cancel an active Google Play subscription.
+Users should manage subscriptions separately.
+</p>
+<a class="button" href="./delete-account.html">
+Request Account Deletion
+</a>
+</section>
+
+<section>
+<h2>17. Security</h2>
+<p>
+ScamVeyra is designed with privacy and security
+controls appropriate to its supported features.
+However, no application, network or storage
+system can guarantee absolute security.
+</p>
+<p>
+Users should independently verify suspicious
+communications and transactions through trusted
+official channels.
+</p>
+</section>
+
+<section>
+<h2>18. Changes to This Policy</h2>
+<p>
+BS Innovations may update this Privacy Policy
+when application features, service providers,
+data handling practices or applicable
+requirements change.
+</p>
+<p>
+The latest policy will be available at this
+website address.
+</p>
+</section>
+
+<section>
+<h2>19. Contact Us</h2>
+<p>
+For privacy questions, technical support,
+account deletion or data-related requests,
+please contact:
+</p>
+<p>
+<strong>BS Innovations</strong><br>
+Application: ScamVeyra<br>
+Email:
+<a href="mailto:bsinnovations.apps@gmail.com">
+bsinnovations.apps@gmail.com
+</a>
+</p>
+</section>
+
+<footer>
+    <strong>ScamVeyra</strong><br>
+    Verify Before You Trust<br>
+    Developed by BS Innovations<br><br>
+    &copy; 2026 BS Innovations.
+    All rights reserved.
+</footer>
+
+</main>
+</body>
+</html>
